@@ -1,0 +1,11 @@
+.git
+.gitignore
+.venv
+__pycache__
+*.py[cod]
+*.csv
+*.xlsx
+.DS_Store
+README.md
+Hacienda270Helper.md
+

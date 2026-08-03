@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    container_name: hacienda-270-helper
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
+
