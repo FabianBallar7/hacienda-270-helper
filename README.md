@@ -23,6 +23,12 @@ Docker.
 Los registros se guardan únicamente en la sesión activa del navegador. No existe
 una base de datos en esta primera versión.
 
+En las siguientes imagenes se muestra el funcionamiento básico del app. 
+
+![Diagrama del app parte 1](Fig1.png)
+![Diagrama del app parte 2](Fig2.png)
+
+
 ## Objetivos de aprendizaje
 
 Este proyecto permite practicar conceptos como:
